@@ -1,0 +1,122 @@
+[
+  {
+    "talk_id": "ted-prototype-01",
+    "page_url": "https://www.ted.com/talks/alan_kay_shares_a_powerful_idea_about_ideas",
+    "image_url": "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/33207_480x360.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-01.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-02",
+    "page_url": "https://www.ted.com/talks/derek_sivers_how_to_start_a_movement",
+    "image_url": "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/6a9cdd2f78fe58b1214125365612fae20bf8b3c5_2880x1620.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-02.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-03",
+    "page_url": "https://www.ted.com/talks/kamal_meattle_on_how_to_grow_your_own_fresh_air",
+    "image_url": "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/ce98be60-f75c-43b4-acde-bfa8993646a4/KamalMeattle_2009U-embed.jpg?quality=90",
+    "local_path": "assets/talk-images/ted-prototype-03.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-04",
+    "page_url": "https://www.ted.com/talks/robert_thurman_on_compassion",
+    "image_url": "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/ed69ba8d-ef7b-499b-89e0-03f7abbdea18/RobertThurman_2009P-embed.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-04.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-05",
+    "page_url": "https://www.ted.com/talks/jamil_abu_wardeh_bringing_comedy_to_the_axis_of_evil",
+    "image_url": "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/192130_800x600.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-05.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-06",
+    "page_url": "https://www.ted.com/talks/majora_carter_s_tale_of_urban_renewal",
+    "image_url": "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/c3308f55-be29-4683-961d-d867fac98083/MajoraCarter_2006-embed.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-06.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-07",
+    "page_url": "https://www.ted.com/talks/adam_ostrow_after_your_final_status_update",
+    "image_url": "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/1c82493a6f6e64750d43b1f6e301549bc466f117_2880x1620.jpg?quality=90",
+    "local_path": "assets/talk-images/ted-prototype-07.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-08",
+    "page_url": "https://www.ted.com/talks/paola_antonelli_treats_design_as_art",
+    "image_url": "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/24481_480x360.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-08.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-09",
+    "page_url": "https://www.ted.com/talks/alisa_miller_shares_the_news_about_the_news",
+    "image_url": "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/6be142c4-85cd-454a-b72f-aa7a9446c103/AlisaMiller_2008-embed.jpg?quality=90",
+    "local_path": "assets/talk-images/ted-prototype-09.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-10",
+    "page_url": "https://www.ted.com/talks/kakenya_ntaiya_a_girl_who_demanded_school",
+    "image_url": "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/18e65caa-dabd-4c3d-b4d8-34d06bac3f97/KakenyaNtaiya_2012X-embed.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-10.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-11",
+    "page_url": "https://www.ted.com/talks/sanjay_dastoor_a_skateboard_with_a_boost",
+    "image_url": "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/f08363105a3a1102149c998c7ceed09aeb1c2766_1600x1200.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-11.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-12",
+    "page_url": "https://www.ted.com/talks/steven_strogatz_on_sync",
+    "image_url": "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/905bc2a6-00b4-4f31-8fbe-d851b15ebb85/StevenStrogatz_2004_embed.JPG?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-12.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-13",
+    "page_url": "https://www.ted.com/talks/richard_dawkins_on_militant_atheism",
+    "image_url": "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/6f21e96e-621d-492f-8a4d-6642f6f22a0d/RichardDawkins_2002-embed.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-13.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-14",
+    "page_url": "https://www.ted.com/talks/jeff_hawkins_on_how_brain_science_will_change_computing",
+    "image_url": "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/dfc244d5b81ab35ce80a3c4f19877b23f8be7a27_2880x1620.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-14.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-15",
+    "page_url": "https://www.ted.com/talks/lennart_green_does_close_up_card_magic",
+    "image_url": "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/f41dd29b-0996-4d13-aab6-47fcfeb9b91f/LennartGreen_2005-embed.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-15.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-16",
+    "page_url": "https://www.ted.com/talks/roger_ebert_remaking_my_voice",
+    "image_url": "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/af00ccd85bde0644fb664736e170904fa1ba8b24_1600x1200.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-16.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-17",
+    "page_url": "https://www.ted.com/talks/sherwin_nuland_on_hope",
+    "image_url": "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/66843_800x600.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-17.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-18",
+    "page_url": "https://www.ted.com/talks/kevin_kelly_on_the_next_5_000_days_of_the_web",
+    "image_url": "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/b9bbb502-761e-4078-b46b-d9467e836cd9/KevinKelly_2007P-embed.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-18.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-19",
+    "page_url": "https://www.ted.com/talks/kwabena_boahen_on_a_computer_that_works_like_the_brain",
+    "image_url": "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/49376_480x360.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-19.jpg"
+  },
+  {
+    "talk_id": "ted-prototype-20",
+    "page_url": "https://www.ted.com/talks/yoav_medan_ultrasound_surgery_healing_without_cuts",
+    "image_url": "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/af1525f66bfdd85294d1b7b195aeafe3a469c5c2_800x600.jpg?u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&c=1050%2C550&w=640",
+    "local_path": "assets/talk-images/ted-prototype-20.jpg"
+  }
+]

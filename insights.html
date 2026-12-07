@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A bilingual TED opening corpus studying opening strategies and semantic or communicative Chinese subtitle choices."
+    />
+    <title>Hooked! — TED opening corpus</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=30" />
+    <script src="app.js?v=33" defer></script>
+  </head>
+  <body data-page="insights" data-view="insights">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a
+        class="wordmark"
+        href="index.html"
+        data-view-link="overview"
+        aria-label="Hooked!, home"
+      >
+        Hooked!
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html" data-view-link="overview">Overview</a>
+        <a href="corpus.html" data-view-link="corpus">Corpus</a>
+        <a href="insights.html" data-view-link="insights">Insights</a>
+        <a href="report.html" data-view-link="report">Report</a>
+        <a href="method.html" data-view-link="method">Method</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Language">
+          <button type="button" data-language="en" aria-pressed="true">EN</button>
+          <button
+            type="button"
+            data-language="zh"
+            aria-pressed="false"
+            lang="zh-CN"
+          >
+            中文
+          </button>
+        </div>
+        <span class="prototype-tag">1,113-talk corpus</span>
+      </div>
+    </header>
+
+    <main id="main">
+      <section
+        class="insights-section"
+        id="insights"
+        data-view-panel="insights"
+        aria-labelledby="insights-title"
+      >
+        <div class="section-heading section-heading-wide">
+          <p class="eyebrow">Interactive insights</p>
+          <h2 id="insights-title">Where opening strategies meet translation choices.</h2>
+          <p>
+            Select a bar, heatmap cell or flow path to filter the corpus.
+            All three views use the same 1,113 opening examples.
+          </p>
+        </div>
+
+        <div class="insight-grid">
+          <article class="chart-block chart-block-opening" aria-labelledby="opening-chart-title">
+            <header>
+              <h3 id="opening-chart-title">How the talks begin</h3>
+              <p>One dominant strategy per opening example. Select a bar to filter.</p>
+            </header>
+            <div id="opening-chart" class="bar-chart"></div>
+          </article>
+
+          <article class="chart-block chart-block-heatmap" aria-labelledby="heatmap-title">
+            <header>
+              <h3 id="heatmap-title">Opening strategy × translation strategy</h3>
+              <p>Select a cell to see how semantic and communicative translation distribute.</p>
+            </header>
+            <div class="heatmap-scroll">
+              <div id="heatmap" class="heatmap-chart"></div>
+            </div>
+          </article>
+
+          <section class="flow-showcase" aria-labelledby="flow-title">
+            <article class="chart-block-flow">
+              <header>
+                <h3 id="flow-title">From opening move to translation</h3>
+                <p>
+                  Ribbon thickness is scaled to fit the full corpus. Hover a
+                  strategy to isolate its paths; click a node or ribbon to
+                  inspect an example.
+                </p>
+              </header>
+              <div class="strategy-flow-scroll">
+                <div id="strategy-flow" class="strategy-flow"></div>
+                <div id="flow-tooltip" class="chart-tooltip" hidden></div>
+              </div>
+              <div
+                class="chart-legend"
+                id="flow-legend"
+                aria-label="Translation strategy legend"
+              ></div>
+            </article>
+
+            <aside class="selection-card" id="selection-card" aria-live="polite">
+              <div class="selection-card-heading">
+                <p class="selection-card-label">The opening behind this path</p>
+                <span class="selection-card-arrow" aria-hidden="true">←</span>
+              </div>
+              <p class="selection-empty">
+                Pick a flow, an opening strategy or a translation direction on
+                the left. Its opening will appear here.
+              </p>
+              <div class="selection-content" id="selection-content" hidden></div>
+            </aside>
+          </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Hooked!</p>
+      <p>Anonymous course project · 2026 · 1,113-talk corpus</p>
+      <a href="index.html" data-view-link="overview">Back to top</a>
+    </footer>
+  </body>
+</html>

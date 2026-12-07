@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A bilingual TED opening corpus studying opening strategies and semantic or communicative Chinese subtitle choices."
+    />
+    <title>Hooked! — TED opening corpus</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=30" />
+    <script src="app.js?v=33" defer></script>
+  </head>
+  <body data-page="corpus" data-view="corpus">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a
+        class="wordmark"
+        href="index.html"
+        data-view-link="overview"
+        aria-label="Hooked!, home"
+      >
+        Hooked!
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html" data-view-link="overview">Overview</a>
+        <a href="corpus.html" data-view-link="corpus">Corpus</a>
+        <a href="insights.html" data-view-link="insights">Insights</a>
+        <a href="report.html" data-view-link="report">Report</a>
+        <a href="method.html" data-view-link="method">Method</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Language">
+          <button type="button" data-language="en" aria-pressed="true">EN</button>
+          <button
+            type="button"
+            data-language="zh"
+            aria-pressed="false"
+            lang="zh-CN"
+          >
+            中文
+          </button>
+        </div>
+        <span class="prototype-tag">1,113-talk corpus</span>
+      </div>
+    </header>
+
+    <main id="main">
+      <section
+        class="corpus-section"
+        id="corpus"
+        data-view-panel="corpus"
+        aria-labelledby="corpus-title"
+      >
+        <div class="section-heading">
+          <p class="eyebrow">Corpus explorer</p>
+          <h2 id="corpus-title">One opening, one case.</h2>
+          <p>
+            Search both languages, filter the opening strategy or translation
+            orientation, and open the original TED record for context.
+          </p>
+        </div>
+
+        <div class="explorer-layout">
+          <aside class="filter-panel" aria-label="Corpus filters">
+            <div class="filter-heading">
+              <h3>Filter the openings</h3>
+              <button class="quiet-button" id="reset-filters" type="button">
+                Reset
+              </button>
+            </div>
+
+            <label class="search-field" for="corpus-search">
+              <span>Search English or Chinese</span>
+              <input
+                id="corpus-search"
+                type="search"
+                placeholder="Try “question” or “新闻”"
+                autocomplete="off"
+              />
+            </label>
+
+            <label class="select-field" for="strategy-filter">
+              <span>Opening strategy</span>
+              <select id="strategy-filter"></select>
+            </label>
+
+            <label class="select-field" for="translation-filter">
+              <span>Translation strategy</span>
+              <select id="translation-filter"></select>
+            </label>
+
+            <label class="select-field" for="topic-filter">
+              <span>Topic tag</span>
+              <select id="topic-filter"></select>
+            </label>
+
+          </aside>
+
+          <div class="results-panel">
+            <div class="results-bar">
+              <p id="result-count" aria-live="polite">1,113 opening examples from 1,113 talks</p>
+              <button class="quiet-button" id="clear-active" type="button" hidden>
+                Clear filters
+              </button>
+            </div>
+            <div class="active-filters" id="active-filters"></div>
+            <div class="entry-list" id="entry-list"></div>
+            <button class="load-more" id="load-more" type="button" hidden>
+              Show more openings
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Hooked!</p>
+      <p>Anonymous course project · 2026 · 1,113-talk corpus</p>
+      <a href="index.html" data-view-link="overview">Back to top</a>
+    </footer>
+  </body>
+</html>
