@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="AI use declaration for the Hooked! TED opening corpus project."
+    />
+    <title>Hooked! — AI use declaration</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=33" />
+    <script src="app.js?v=37" defer></script>
+  </head>
+  <body data-page="ai-use" data-view="ai-use">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="index.html" data-view-link="overview" aria-label="Hooked!, home">
+        Hooked!
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html" data-view-link="overview">Overview</a>
+        <a href="corpus.html" data-view-link="corpus">Corpus</a>
+        <a href="insights.html" data-view-link="insights">Insights</a>
+        <a href="report.html" data-view-link="report">Report</a>
+        <a href="method.html" data-view-link="method">Method</a>
+        <a href="codebook.html" data-view-link="codebook">Codebook</a>
+        <a href="ai-use.html" data-view-link="ai-use">AI use</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Language">
+          <button type="button" data-language="en" aria-pressed="true">EN</button>
+          <button type="button" data-language="zh" aria-pressed="false" lang="zh-CN">中文</button>
+        </div>
+        <span class="prototype-tag">1,113-talk corpus</span>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="reference-section ai-use-section" id="ai-use" aria-labelledby="ai-use-title">
+        <div class="reference-heading">
+          <p class="eyebrow" data-i18n="aiUseEyebrow">AI use declaration</p>
+          <h1 id="ai-use-title" data-i18n="aiUseTitle">How AI was used</h1>
+          <p data-i18n="aiUseIntro">
+            This declaration records the division of labour between the AI agent
+            and the researcher. AI supported the work; it did not replace the
+            responsibility for checking the corpus, interpreting translation
+            choices or submitting the project.
+          </p>
+        </div>
+
+        <div class="ai-use-grid">
+          <article>
+            <h2 data-i18n="aiToolsTitle">Tools and model</h2>
+            <p data-i18n="aiToolsBody">
+              OpenAI Codex desktop agent, based on GPT-5. The interface did not
+              expose a more specific model snapshot. No separate machine
+              translation system was used to generate corpus entries.
+            </p>
+          </article>
+
+          <article>
+            <h2 data-i18n="aiTasksTitle">What AI was asked to do</h2>
+            <p data-i18n="aiTasksBody">
+              AI parsed the local OPUS files, generated JSON and CSV data,
+              drafted the static website and interactive charts, proposed
+              first-pass categories, drafted interface copy, and helped audit
+              the site against the project brief.
+            </p>
+          </article>
+
+          <article>
+            <h2 data-i18n="aiHumanTitle">What the researcher checked</h2>
+            <p data-i18n="aiHumanBody">
+              The researcher chose the topic and the translation framework,
+              reviewed the site's visual and interaction requirements, requested
+              changes to the classification and presentation, and checked the
+              published website. Corpus entries marked human_checked=yes have
+              been confirmed by the researcher; entries marked no remain
+              first-pass data.
+            </p>
+          </article>
+
+          <article>
+            <h2 data-i18n="aiPromptsTitle">Prompts that worked</h2>
+            <p data-i18n="aiPromptsBody">
+              “Build a bilingual TED opening corpus from the local OPUS files,
+              with one traceable opening case per talk and downloadable JSON and
+              CSV.” And: “Audit the site against the brief and identify every
+              missing data field, report section and visualization requirement.”
+            </p>
+          </article>
+
+          <article>
+            <h2 data-i18n="aiErrorTitle">One AI error and the correction</h2>
+            <p data-i18n="aiErrorBody">
+              The first Sankey chart multiplied a fixed ribbon thickness by the
+              number of cases. Once the corpus grew to 1,113 entries, the
+              largest path became far wider than the chart and the diagram
+              collapsed into overlapping bands. The error was visible in the
+              rendered page. The chart was rebuilt with a scaled plot area,
+              complete labels and a focus interaction.
+            </p>
+          </article>
+
+          <article>
+            <h2 data-i18n="aiLimitTitle">Where human judgement remains essential</h2>
+            <p data-i18n="aiLimitBody">
+              AI can propose categories, but it cannot certify that a boundary
+              is defensible or that a translation definitely belongs to one
+              Newmark orientation. Those judgements require comparison with the
+              source talk, the subtitle, the codebook and, where necessary, a
+              second reader.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Hooked!</p>
+      <p>Anonymous course project · 2026 · 1,113-talk corpus</p>
+      <a href="index.html" data-view-link="overview">Back to top</a>
+    </footer>
+  </body>
+</html>

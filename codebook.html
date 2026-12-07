@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="The bilingual codebook used to classify TED opening strategies and subtitle translation choices."
+    />
+    <title>Hooked! — Codebook</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=33" />
+    <script src="app.js?v=37" defer></script>
+    <script src="codebook.js?v=1" defer></script>
+  </head>
+  <body data-page="codebook" data-view="codebook">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="index.html" data-view-link="overview" aria-label="Hooked!, home">
+        Hooked!
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html" data-view-link="overview">Overview</a>
+        <a href="corpus.html" data-view-link="corpus">Corpus</a>
+        <a href="insights.html" data-view-link="insights">Insights</a>
+        <a href="report.html" data-view-link="report">Report</a>
+        <a href="method.html" data-view-link="method">Method</a>
+        <a href="codebook.html" data-view-link="codebook">Codebook</a>
+        <a href="ai-use.html" data-view-link="ai-use">AI use</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Language">
+          <button type="button" data-language="en" aria-pressed="true">EN</button>
+          <button type="button" data-language="zh" aria-pressed="false" lang="zh-CN">中文</button>
+        </div>
+        <span class="prototype-tag">1,113-talk corpus</span>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="reference-section codebook-section" id="codebook" aria-labelledby="codebook-title">
+        <div class="reference-heading">
+          <p class="eyebrow" data-i18n="codebookEyebrow">Classification scheme</p>
+          <h1 id="codebook-title">Codebook</h1>
+          <p id="codebook-intro">
+            These categories identify the speaker's dominant first move. The
+            labels are mutually exclusive for counting, even when an opening
+            contains several rhetorical signals. Translation is coded separately
+            with Newmark's semantic and communicative orientations.
+          </p>
+        </div>
+
+        <div class="codebook-list" id="codebook-list"></div>
+
+        <section class="codebook-log" aria-labelledby="codebook-log-title">
+          <h2 id="codebook-log-title">Codebook change log</h2>
+          <p id="codebook-log-body">
+            Version 1 tested an initial four-line window. Version 2 reduced the
+            unit to one complete line or two closely linked lines. Version 3
+            separated greeting/warm-up from other openings and added audience
+            prompt so that direct requests were not hidden inside the question
+            category. The 13-category scheme was retained at the project
+            owner's request; this is a documented deviation from the brief's
+            suggested three-to-six-category range.
+          </p>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Hooked!</p>
+      <p>Anonymous course project · 2026 · 1,113-talk corpus</p>
+      <a href="index.html" data-view-link="overview">Back to top</a>
+    </footer>
+  </body>
+</html>

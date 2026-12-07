@@ -32,15 +32,28 @@ def main() -> None:
     footer = footer_match.group(0)
 
     for page, section_class in PAGES.items():
-        match = re.search(
-            rf'<section\b[^>]*\bclass="{re.escape(section_class)}"[^>]*>.*?</section>',
+        start_match = re.search(
+            rf'<section\b[^>]*\bclass="[^"]*\b{re.escape(section_class)}\b[^"]*"[^>]*>',
             source,
             re.DOTALL,
         )
-        if not match:
+        if not start_match:
             raise ValueError(f"Could not find section .{section_class}")
 
-        section = match.group(0)
+        depth = 0
+        section_end = None
+        for tag in re.finditer(r"<section\b|</section>", source[start_match.start() :]):
+            if tag.group(0) == "</section>":
+                depth -= 1
+            else:
+                depth += 1
+            if depth == 0:
+                section_end = start_match.start() + tag.end()
+                break
+        if section_end is None:
+            raise ValueError(f"Could not find the end of .{section_class}")
+
+        section = source[start_match.start() : section_end]
         section = re.sub(
             r'^(<section\b[^>]*?)\s+hidden(?=[\s>])',
             r"\1",

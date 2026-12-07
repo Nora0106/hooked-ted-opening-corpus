@@ -9,8 +9,8 @@
     />
     <title>Hooked! — TED opening corpus</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="styles.css?v=30" />
-    <script src="app.js?v=33" defer></script>
+    <link rel="stylesheet" href="styles.css?v=33" />
+    <script src="app.js?v=37" defer></script>
   </head>
   <body data-page="report" data-view="report">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -30,6 +30,8 @@
         <a href="insights.html" data-view-link="insights">Insights</a>
         <a href="report.html" data-view-link="report">Report</a>
         <a href="method.html" data-view-link="method">Method</a>
+        <a href="codebook.html" data-view-link="codebook">Codebook</a>
+        <a href="ai-use.html" data-view-link="ai-use">AI use</a>
       </nav>
       <div class="header-actions">
         <div class="language-switch" role="group" aria-label="Language">
@@ -55,72 +57,118 @@
         aria-labelledby="report-title"
       >
         <div class="report-heading">
-          <p class="eyebrow">Learning report</p>
-          <h2 id="report-title">What the shorter unit changed</h2>
-          <p class="report-deck">
-            A concise account of the revised unit, the opening categories and
-            Newmark's two translation orientations.
+          <p class="eyebrow" data-i18n="reportEyebrow">Learning report</p>
+          <h2 id="report-title" data-i18n="reportTitleNew">
+            Hooked!: from attention to subtitle choice
+          </h2>
+          <p class="report-deck" data-i18n="reportDeckNew">
+            How a bilingual corpus makes TED opening moves visible and asks
+            what Chinese subtitles preserve, adapt or recreate.
           </p>
         </div>
 
-        <div class="report-body">
+        <div class="report-body report-story">
           <article>
-            <h3>Why one opening example per talk</h3>
-            <p>
-              The earlier four-line windows made the boundary consistent, but
-              they often split a single rhetorical move into fragments. The
-              revised design keeps one subtitle line when it can stand alone and
-              adds a second only when the two lines are difficult to understand
-              separately. This makes the unit closer to the example a reader
-              would actually discuss.
-            </p>
-            <p>
-              Each example now receives one dominant opening strategy. Personal
-              narrative combines stories, lived experience and
-              self-introduction. Data introduction starts with a number, size or
-              measurable claim; common ground begins from a premise the audience
-              already recognises; a famous quotation begins through another
-              recognised voice. Provocative claim names a strong statement that
-              deliberately challenges an expectation. The categories are not
-              exclusive in principle, but one primary move is recorded for
-              comparison.
-            </p>
-          </article>
-
-          <blockquote>
-            “The translation is not a second copy of the opening. It is another
-            attempt to make the same move work for a Chinese audience.”
-          </blockquote>
-
-          <article>
-            <h3>Semantic and communicative translation</h3>
-            <p>
-              Following Peter Newmark, semantic translation stays close to the
-              contextual meaning and form of the source, while communicative
-              translation works toward a natural effect for target readers.
-              Subtitles routinely combine both. The prototype therefore records
-              the dominant orientation of each opening rather than claiming that
-              every word belongs exclusively to one camp.
-            </p>
-            <p>
-              The expanded corpus contains 1,113 opening examples. The original
-              20 reviewed examples keep their manual labels; the remaining
-              entries use a transparent first-pass rule set and require further
-              human checking. The category totals are therefore a working
-              description of the corpus, not final evidence about TED
-              subtitles.
+            <p class="report-kicker">01</p>
+            <h3 data-i18n="reportOriginTitle">Origin</h3>
+            <p data-i18n="reportOriginBody">
+              TED speakers compete for attention from their first sentence. I
+              wanted to understand what they do in those opening seconds and
+              whether Chinese subtitles keep, adjust or recreate that effect.
             </p>
           </article>
 
           <article>
-            <h3>What AI helped with—and what it could not decide</h3>
-            <p>
-              AI helped parse the parallel corpus, form one- or two-line opening
-              units and propose first-pass categories. It cannot decide by
-              itself whether a category is defensible or whether a translation
-              is dominantly semantic. The researcher must check the boundary,
-              compare both languages and revise the label. Those decisions
-              remain visible as part of the project.
+            <p class="report-kicker">02</p>
+            <h3 data-i18n="reportBackgroundTitle">Background</h3>
+            <p data-i18n="reportBackgroundBody">
+              Parallel subtitle corpora support broad translation research, but
+              full transcripts make it difficult to inspect recurring opening
+              moves. Newmark's semantic and communicative orientations provide
+              a focused way to compare closeness to the source with attention
+              to the target audience's response.
+            </p>
+          </article>
+
+          <article>
+            <p class="report-kicker">03</p>
+            <h3 data-i18n="reportGapTitle">Gap</h3>
+            <p data-i18n="reportGapBody">
+              Most subtitle search tools are organized around generic sentence
+              pairs rather than rhetorical function. This project creates an
+              opening-specific bridge: each case links a speaker's first move,
+              its Chinese subtitle, a translation orientation and the original
+              TED talk.
+            </p>
+          </article>
+
+          <article>
+            <p class="report-kicker">04</p>
+            <h3 data-i18n="reportQuestionsTitle">Questions</h3>
+            <p data-i18n="reportQuestionsBody">
+              Which opening strategies recur in TED talks? How do semantic and
+              communicative translation distribute across those strategies?
+              And when the opening changes in Chinese, what kind of effect is
+              being recreated?
+            </p>
+          </article>
+
+          <article>
+            <p class="report-kicker">05</p>
+            <h3 data-i18n="reportMethodTitle">Method</h3>
+            <p data-i18n="reportMethodBody">
+              I used OPUS TED2013 v1.1. All 1,124 talk blocks were checked;
+              1,113 with usable aligned subtitle lines were retained and 11
+              music or performance blocks without subtitle text were excluded.
+              Each talk contributes one opening case. The current coding scheme
+              contains 13 opening categories and Newmark's two translation
+              orientations. The first 20 cases retain reviewed labels; the
+              remaining labels are marked as a reproducible first pass, and a
+              fixed-seed 50-case review sample is provided for verification.
+            </p>
+          </article>
+
+          <article>
+            <p class="report-kicker">06</p>
+            <h3 data-i18n="reportAnalysisTitle">Analysis</h3>
+            <p data-i18n="reportAnalysisBody">
+              “How the talks begin” shows the distribution of opening moves:
+              direct thesis is the largest category at 664 of 1,113 cases,
+              followed by personal narrative at 128 and question at 89.
+              “Opening strategy × translation strategy” shows how each opening
+              move divides between semantic and communicative translation.
+              “From opening move to translation” follows the same cases as
+              paths, making the concentration of semantic translation visible:
+              874 cases are semantic in the current first pass and 239 are
+              communicative. These totals should be read as corpus evidence,
+              not as a final claim about all TED subtitles.
+            </p>
+          </article>
+
+          <article>
+            <p class="report-kicker">07</p>
+            <h3 data-i18n="reportConclusionTitle">Conclusion</h3>
+            <p data-i18n="reportConclusionBody">
+              The project turns 1,113 bilingual opening excerpts into a
+              searchable and visual corpus. It shows that opening moves can be
+              compared systematically and that subtitles often preserve the
+              proposition while changing the wording through which its effect
+              reaches Chinese viewers. The shared filters keep this
+              interpretation accountable to the examples.
+            </p>
+          </article>
+
+          <article>
+            <p class="report-kicker">08</p>
+            <h3 data-i18n="reportReflectionTitle">Reflection</h3>
+            <p data-i18n="reportReflectionBody">
+              The hardest part was not building the interface but keeping the
+              unit, categories and evidence consistent. AI was useful for
+              extracting data, drafting code and proposing a first pass, but it
+              could not decide whether a category boundary was defensible or
+              whether a translation truly preserved the opening's effect. A
+              useful next step would be to complete the human review of the
+              fixed sample and compare our labels with a second coder.
             </p>
           </article>
         </div>

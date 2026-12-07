@@ -9,8 +9,8 @@
     />
     <title>Hooked! — TED opening corpus</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="styles.css?v=30" />
-    <script src="app.js?v=33" defer></script>
+    <link rel="stylesheet" href="styles.css?v=33" />
+    <script src="app.js?v=37" defer></script>
   </head>
   <body data-page="method" data-view="method">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -30,6 +30,8 @@
         <a href="insights.html" data-view-link="insights">Insights</a>
         <a href="report.html" data-view-link="report">Report</a>
         <a href="method.html" data-view-link="method">Method</a>
+        <a href="codebook.html" data-view-link="codebook">Codebook</a>
+        <a href="ai-use.html" data-view-link="ai-use">AI use</a>
       </nav>
       <div class="header-actions">
         <div class="language-switch" role="group" aria-label="Language">
@@ -96,6 +98,33 @@
               against the source talks.
             </p>
           </article>
+          <article>
+            <h3 data-i18n="methodFieldsTitle">Required data fields</h3>
+            <p data-i18n="methodFieldsBody">
+              Every row exposes source_text, target_text, source, category and
+              human_checked, alongside the opening-specific fields used by the
+              interface. Each source value includes the corpus version, TED URL
+              and collection date.
+            </p>
+          </article>
+          <article>
+            <h3 data-i18n="methodReviewTitle">Review protocol</h3>
+            <p data-i18n="methodReviewBody">
+              The earlier 20 cases retain reviewed labels. A separate
+              fixed-seed sample of 50 cases is published for direct checking
+              against TED; only entries explicitly confirmed by the researcher
+              are marked human_checked=yes.
+            </p>
+          </article>
+          <article>
+            <h3 data-i18n="methodLogTitle">Codebook changes</h3>
+            <p data-i18n="methodLogBody">
+              The coding unit was shortened from a four-line window to one
+              complete line or two closely linked lines. Greeting/warm-up and
+              audience prompt were separated so that social openings and direct
+              requests were not forced into question or thesis categories.
+            </p>
+          </article>
         </div>
 
         <div class="source-actions">
@@ -104,6 +133,9 @@
           </a>
           <a class="text-link" href="data/corpus.csv" download>
             Download annotations as CSV
+          </a>
+          <a class="text-link" href="data/human-check-sample.csv" download>
+            Download the 50-case review sample
           </a>
           <a class="text-link" href="https://opus.nlpl.eu/TED2013-v1.1.php">
             Visit the OPUS corpus record

@@ -25,8 +25,14 @@ REQUIRED_FIELDS = {
     "line_count",
     "en_segments",
     "zh_segments",
+    "source_text",
+    "target_text",
     "en_text",
     "zh_text",
+    "category",
+    "human_checked",
+    "collected_at",
+    "unit",
     "en_words",
     "zh_chars",
     "opening_strategy",
@@ -77,6 +83,12 @@ def main() -> None:
         assert not missing, f"{entry.get('entry_id')}: missing {sorted(missing)}"
         assert entry["en_text"].strip()
         assert entry["zh_text"].strip()
+        assert entry["source_text"] == entry["en_text"]
+        assert entry["target_text"] == entry["zh_text"]
+        assert entry["category"] == entry["opening_strategy"]
+        assert entry["human_checked"] in {"yes", "no"}
+        assert entry["collected_at"] == "2026-12-08"
+        assert entry["talk_url"] in entry["source"]
         assert entry["line_count"] in {1, 2}
         assert len(entry["en_segments"]) == entry["line_count"]
         assert len(entry["zh_segments"]) == entry["line_count"]
@@ -97,9 +109,16 @@ def main() -> None:
         entry["entry_id"] for entry in entries
     }
 
+    checked = sum(entry["human_checked"] == "yes" for entry in entries)
+    if checked < 50:
+        print(
+            f"Warning: only {checked} entries are marked human_checked=yes; "
+            "the brief requires at least 50."
+        )
+
     print(
         f"Dataset valid: {len(entries)} talks, one opening example per talk, "
-        "semantic/communicative translation only."
+        f"semantic/communicative translation only, {checked} human-checked."
     )
 
 

@@ -9,8 +9,8 @@
     />
     <title>Hooked! — TED opening corpus</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="styles.css?v=30" />
-    <script src="app.js?v=33" defer></script>
+    <link rel="stylesheet" href="styles.css?v=33" />
+    <script src="app.js?v=37" defer></script>
   </head>
   <body data-page="corpus" data-view="corpus">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -30,6 +30,8 @@
         <a href="insights.html" data-view-link="insights">Insights</a>
         <a href="report.html" data-view-link="report">Report</a>
         <a href="method.html" data-view-link="method">Method</a>
+        <a href="codebook.html" data-view-link="codebook">Codebook</a>
+        <a href="ai-use.html" data-view-link="ai-use">AI use</a>
       </nav>
       <div class="header-actions">
         <div class="language-switch" role="group" aria-label="Language">
@@ -83,7 +85,7 @@
             </label>
 
             <label class="select-field" for="strategy-filter">
-              <span>Opening strategy</span>
+              <span>Category / opening strategy</span>
               <select id="strategy-filter"></select>
             </label>
 
@@ -95,6 +97,11 @@
             <label class="select-field" for="topic-filter">
               <span>Topic tag</span>
               <select id="topic-filter"></select>
+            </label>
+
+            <label class="select-field" for="human-check-filter">
+              <span>Human checked</span>
+              <select id="human-check-filter"></select>
             </label>
 
           </aside>

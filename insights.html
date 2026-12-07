@@ -9,8 +9,8 @@
     />
     <title>Hooked! — TED opening corpus</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="styles.css?v=30" />
-    <script src="app.js?v=33" defer></script>
+    <link rel="stylesheet" href="styles.css?v=33" />
+    <script src="app.js?v=37" defer></script>
   </head>
   <body data-page="insights" data-view="insights">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -30,6 +30,8 @@
         <a href="insights.html" data-view-link="insights">Insights</a>
         <a href="report.html" data-view-link="report">Report</a>
         <a href="method.html" data-view-link="method">Method</a>
+        <a href="codebook.html" data-view-link="codebook">Codebook</a>
+        <a href="ai-use.html" data-view-link="ai-use">AI use</a>
       </nav>
       <div class="header-actions">
         <div class="language-switch" role="group" aria-label="Language">
@@ -63,19 +65,48 @@
           </p>
         </div>
 
+        <div class="insight-filter-bar" aria-label="Filter all visualizations">
+          <label for="insight-category-filter">
+            <span>Category</span>
+            <select id="insight-category-filter"></select>
+          </label>
+          <label for="insight-translation-filter">
+            <span>Translation</span>
+            <select id="insight-translation-filter"></select>
+          </label>
+          <label for="insight-topic-filter">
+            <span>Topic</span>
+            <select id="insight-topic-filter"></select>
+          </label>
+          <label for="insight-human-filter">
+            <span>Human checked</span>
+            <select id="insight-human-filter"></select>
+          </label>
+          <button class="quiet-button" id="reset-insights" type="button">
+            Reset
+          </button>
+        </div>
+
         <div class="insight-grid">
           <article class="chart-block chart-block-opening" aria-labelledby="opening-chart-title">
             <header>
               <h3 id="opening-chart-title">How the talks begin</h3>
-              <p>One dominant strategy per opening example. Select a bar to filter.</p>
+              <p>Which opening strategies are most common in the corpus?</p>
             </header>
+            <label class="chart-control" for="opening-sort">
+              <span>Sort categories</span>
+              <select id="opening-sort">
+                <option value="count">Most frequent</option>
+                <option value="label">Alphabetical</option>
+              </select>
+            </label>
             <div id="opening-chart" class="bar-chart"></div>
           </article>
 
           <article class="chart-block chart-block-heatmap" aria-labelledby="heatmap-title">
             <header>
               <h3 id="heatmap-title">Opening strategy × translation strategy</h3>
-              <p>Select a cell to see how semantic and communicative translation distribute.</p>
+              <p>How does each opening strategy divide between semantic and communicative translation?</p>
             </header>
             <div class="heatmap-scroll">
               <div id="heatmap" class="heatmap-chart"></div>
@@ -87,9 +118,8 @@
               <header>
                 <h3 id="flow-title">From opening move to translation</h3>
                 <p>
-                  Ribbon thickness is scaled to fit the full corpus. Hover a
-                  strategy to isolate its paths; click a node or ribbon to
-                  inspect an example.
+                  How do opening strategies connect to the two translation
+                  orientations across the filtered corpus?
                 </p>
               </header>
               <div class="strategy-flow-scroll">
@@ -115,6 +145,39 @@
               <div class="selection-content" id="selection-content" hidden></div>
             </aside>
           </section>
+        </div>
+
+        <section class="insight-table-card" aria-labelledby="insight-table-title">
+          <header>
+            <div>
+              <h3 id="insight-table-title">Matching openings</h3>
+              <p id="insight-table-count" aria-live="polite">Showing 0 matching examples</p>
+            </div>
+            <div class="insight-table-actions">
+              <button id="export-filtered-csv" type="button">
+                Download filtered CSV
+              </button>
+              <a id="open-filtered-corpus" href="corpus.html">
+                Open filtered corpus
+              </a>
+            </div>
+          </header>
+          <div class="insight-table-scroll">
+            <table class="insight-table">
+              <thead>
+                <tr>
+                  <th><button type="button" data-table-sort="speaker">Speaker</button></th>
+                  <th><button type="button" data-table-sort="source_text">Opening</button></th>
+                  <th><button type="button" data-table-sort="category">Category</button></th>
+                  <th><button type="button" data-table-sort="translation_strategy">Translation</button></th>
+                  <th><button type="button" data-table-sort="human_checked">Review</button></th>
+                </tr>
+              </thead>
+              <tbody id="insight-table-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
     </main>
 
     <footer class="site-footer">

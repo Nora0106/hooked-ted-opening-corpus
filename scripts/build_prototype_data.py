@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import csv
 import json
+import random
 import re
 from collections import Counter
 from pathlib import Path
@@ -15,6 +16,9 @@ CORPUS_DIR = ROOT / "en-zh-2"
 OUTPUT = ROOT / "data" / "corpus.json"
 CSV_OUTPUT = ROOT / "data" / "corpus.csv"
 SOURCE_PATH = ROOT / "data" / "image-sources.json"
+HUMAN_CHECK_SAMPLE = ROOT / "data" / "human-check-sample.csv"
+COLLECTED_AT = "2026-12-08"
+HUMAN_CHECK_SEED = 2026
 
 
 def read_blocks(path: Path) -> list[list[str]]:
@@ -378,6 +382,9 @@ def main() -> None:
                 "line_count": line_count,
                 "en_segments": en_segments,
                 "zh_segments": zh_segments,
+                "source_text": en_text,
+                "target_text": zh_text,
+                "category": opening_strategy,
                 "en_text": en_text,
                 "zh_text": zh_text,
                 "en_words": len(en_words),
@@ -388,7 +395,13 @@ def main() -> None:
                 "review_status": (
                     "manual_reviewed" if code else "automatic_first_pass"
                 ),
-                "source": "OPUS TED2013 v1.1",
+                "human_checked": "yes" if code else "no",
+                "collected_at": COLLECTED_AT,
+                "unit": "sentence pair",
+                "source": (
+                    f"OPUS TED2013 v1.1; {talk['url']}; "
+                    f"collected {COLLECTED_AT}"
+                ),
             }
         )
 
@@ -400,6 +413,8 @@ def main() -> None:
                     "title": "Hooked!",
                     "status": "full corpus",
                     "source": "OPUS TED2013 v1.1",
+                    "collected_at": COLLECTED_AT,
+                    "human_check_sample_seed": HUMAN_CHECK_SEED,
                     "talk_count": len(entries),
                     "entry_count": len(entries),
                     "source_block_count": len(en_blocks),
@@ -412,6 +427,9 @@ def main() -> None:
                     "automatic_review_count": sum(
                         entry["review_status"] == "automatic_first_pass"
                         for entry in entries
+                    ),
+                    "human_checked_count": sum(
+                        entry["human_checked"] == "yes" for entry in entries
                     ),
                     "opening_strategy_counts": dict(
                         Counter(
@@ -450,6 +468,12 @@ def main() -> None:
         "line_count",
         "en_text",
         "zh_text",
+        "source_text",
+        "target_text",
+        "category",
+        "human_checked",
+        "collected_at",
+        "unit",
         "en_words",
         "zh_chars",
         "opening_strategy",
@@ -466,10 +490,34 @@ def main() -> None:
             row["tags"] = "|".join(entry["tags"])
             writer.writerow(row)
 
+    review_sample = random.Random(HUMAN_CHECK_SEED).sample(
+        entries, k=min(50, len(entries))
+    )
+    review_fields = [
+        "entry_id",
+        "talk_url",
+        "source_text",
+        "target_text",
+        "category",
+        "translation_strategy",
+        "review_status",
+        "human_checked",
+        "reviewer_decision",
+        "error_found",
+        "correction",
+        "source",
+    ]
+    with HUMAN_CHECK_SAMPLE.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=review_fields)
+        writer.writeheader()
+        for entry in review_sample:
+            writer.writerow({field: entry.get(field, "") for field in review_fields})
+
     print(
         f"Wrote {len(entries)} opening examples from {len(entries)} talks "
         f"({len(excluded)} source blocks excluded)."
     )
+    print(f"Human-check sample: {HUMAN_CHECK_SAMPLE} (seed {HUMAN_CHECK_SEED})")
     print(f"JSON: {OUTPUT}")
     print(f"CSV:  {CSV_OUTPUT}")
 
